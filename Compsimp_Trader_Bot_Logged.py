@@ -100,14 +100,6 @@ def log_trade_to_csv(ticket, symbol, action, close_price, profit, reason):
         if ticket in TRADE_DETAILS:
             del TRADE_DETAILS[ticket]
 
-# ... [Imports and other functions remain usage of TRADE_DETAILS] ...
-
-# (For brevity in this tool call, I will rely on context for surrounding code 
-# but I need to make sure I don't delete other functions. 
-# I will use separate replace calls if needed or careful targeting.)
-
-# Let's target the logging area first.
-
 
 def connect_mt5():
     """Attempts to initialize and login to MT5. Returns True if successful."""
